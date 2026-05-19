@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+    <title>Política de privacidad — Stickr</title>
+    <style>
+      :root {
+        --ink: #090d14;
+        --purple: #7f30a6;
+        --purple-deep: #5a1f78;
+        --muted: #6b647a;
+        --surface: #ffffff;
+        --bg: #faf6fd;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+      }
+      .container {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 40px 24px 80px;
+      }
+      header {
+        background: linear-gradient(135deg, #090d14 0%, #2a1240 45%, #5a1f78 80%, #7f30a6 100%);
+        color: #fff;
+        padding: 48px 24px;
+        text-align: center;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 32px;
+        letter-spacing: -0.01em;
+      }
+      header p {
+        margin: 8px 0 0;
+        opacity: 0.85;
+        font-size: 15px;
+      }
+      h2 {
+        color: var(--purple-deep);
+        font-size: 20px;
+        margin-top: 32px;
+        margin-bottom: 8px;
+        letter-spacing: -0.01em;
+      }
+      h3 {
+        font-size: 15px;
+        margin-top: 20px;
+        margin-bottom: 4px;
+        color: var(--ink);
+      }
+      p, li {
+        font-size: 15px;
+        color: #1e1b2e;
+      }
+      ul {
+        padding-left: 22px;
+      }
+      .card {
+        background: var(--surface);
+        border-radius: 16px;
+        padding: 24px 28px;
+        margin-top: 24px;
+        box-shadow: 0 4px 16px rgba(9, 13, 20, 0.06);
+      }
+      a {
+        color: var(--purple);
+        font-weight: 600;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 13px;
+        margin-top: 40px;
+        text-align: center;
+      }
+      strong { color: var(--ink); }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Política de privacidad</h1>
+      <p>Stickr — Gestor de láminas y repetidas</p>
+    </header>
+
+    <div class="container">
+      <div class="card">
+        <p><strong>Resumen rápido:</strong> Stickr no recopila datos personales, no usa cuentas, no usa publicidad, no incluye herramientas de analítica ni rastreo, y no envía información a servidores externos. Toda la información de tus álbumes se guarda únicamente en tu dispositivo.</p>
+      </div>
+
+      <h2>1. Responsable</h2>
+      <p>
+        Esta aplicación, en adelante <strong>"Stickr"</strong> o <strong>"la app"</strong>, es desarrollada y mantenida por <strong>Camilo Ladiez</strong> (Montevideo, Uruguay).
+        Para cualquier consulta sobre esta política podés escribir a
+        <a href="mailto:camiloladiez@gmail.com">camiloladiez@gmail.com</a>.
+      </p>
+
+      <h2>2. Qué información recopila Stickr</h2>
+      <p>Stickr <strong>no recopila ningún dato personal</strong>. En particular, la app no solicita ni almacena:</p>
+      <ul>
+        <li>nombre, email, teléfono u otros datos de identificación;</li>
+        <li>ubicación, contactos, fotos, micrófono ni cámara;</li>
+        <li>identificadores publicitarios ni IDs únicos de dispositivo;</li>
+        <li>historial de uso, eventos de telemetría ni métricas de comportamiento.</li>
+      </ul>
+
+      <h2>3. Datos que la app guarda localmente</h2>
+      <p>
+        Stickr guarda la información de tu colección únicamente en el almacenamiento local de tu dispositivo
+        (<code>localStorage</code> del WebView, clave <code>album_stickers_v1</code>). Esto incluye:
+      </p>
+      <ul>
+        <li>los álbumes que vos mismo creás (nombre, categorías, rangos de números);</li>
+        <li>el conteo de láminas que indicás tener (incluyendo repetidas);</li>
+        <li>las preferencias de filtros y vista.</li>
+      </ul>
+      <p>
+        <strong>Estos datos nunca salen de tu dispositivo</strong>. Si desinstalás la app o borrás los datos
+        de la aplicación desde los ajustes del sistema operativo, esa información se elimina de forma permanente
+        y no es posible recuperarla.
+      </p>
+
+      <h2>4. Permisos del sistema</h2>
+      <p>
+        El único permiso que solicita Stickr es <strong>acceso a Internet</strong> (<code>android.permission.INTERNET</code>).
+        Este permiso está presente por requisito técnico del entorno Capacitor/WebView, pero la app
+        <strong>no realiza llamadas de red para enviar tus datos</strong> a ningún servidor.
+      </p>
+
+      <h2>5. Funcionalidad de compartir</h2>
+      <p>
+        Cuando usás el botón "Compartir repetidas", Stickr genera un texto con la lista de tus láminas duplicadas
+        y lo entrega al sistema operativo a través de la <em>Web Share API</em> (o, si no está disponible, lo copia al
+        portapapeles para que vos lo pegues donde quieras). El destino final del mensaje (WhatsApp, mail, Telegram, etc.)
+        lo elegís vos y queda fuera del alcance de esta política — pasa a regirse por la política de la app destino.
+      </p>
+
+      <h2>6. Servicios de terceros</h2>
+      <p>
+        Stickr <strong>no incorpora SDKs de terceros</strong> para publicidad, analítica, crash reporting,
+        login social ni redes sociales. No usa Google Analytics, Firebase, Facebook SDK, AdMob ni servicios equivalentes.
+      </p>
+
+      <h2>7. Niños</h2>
+      <p>
+        Stickr es apta para todo público y no recopila información de ningún usuario, por lo que tampoco recopila
+        información de menores de edad. No incluye chat, foros, ni interacciones con otros usuarios dentro de la app.
+      </p>
+
+      <h2>8. Cambios en esta política</h2>
+      <p>
+        Si en el futuro Stickr suma funcionalidades que impliquen recopilar o transmitir datos (por ejemplo, sincronización
+        en la nube o cuentas opcionales), esta política se actualizará antes del lanzamiento de esa versión y se notificará
+        dentro de la app. La fecha de última actualización siempre figura al pie de este documento.
+      </p>
+
+      <h2>9. Contacto</h2>
+      <p>
+        Si tenés dudas, sugerencias o querés ejercer cualquier derecho relacionado con tu privacidad,
+        escribí a <a href="mailto:camiloladiez@gmail.com">camiloladiez@gmail.com</a>.
+      </p>
+
+      <p class="meta">Última actualización: 19 de mayo de 2026</p>
+    </div>
+  </body>
+</html>
